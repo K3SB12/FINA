@@ -1,6 +1,3 @@
-# FINA — entrega consolidada 0.2
-Publicar todos los archivos en GitHub Pages (HTTPS), abrir en Safari y añadir a pantalla de inicio. En computadora: python -m http.server 8000 y abrir localhost:8000. No publicar respaldos. No abrir como archivo local para uso real.
-
-Incluye configuración guiada con múltiples registros, cuentas, movimientos, abonos, deudas, planes, presupuestos, metas básicas, historial, informes mensuales, CSV compatible con Excel e impresión PDF del informe. Datos editables y cifrados localmente. Contraseña de 12 caracteres, clave de recuperación, correo de referencia sin envío, respaldo cifrado y validación al restaurar. No hay conexión bancaria ni sincronización. Guardar la clave y respaldos fuera del dispositivo. Los planes no afectan saldos; registrar movimientos reales manualmente. Historial separado de saldos actuales. Los presupuestos se comparan por nombre de categoría.
-
-Pendientes: servicio real de recuperación por correo, auditoría independiente, pruebas Safari/iPhone, calendario salarial precargado, confirmación vinculada de planes, importación masiva, simuladores avanzados y sincronización. No es una versión certificada. Probar con datos ficticios antes de usar información real.
+# FINA 2.0 — piloto móvil
+Publicar todos los archivos en la raíz de GitHub Pages por HTTPS. Antes de actualizar, exportar respaldo cifrado. Se conserva la clave local fina.v1 y formato de respaldo v1. No subir datos personales.
+OCR: requiere internet para descargar Tesseract.js 5.1.1 y sus modelos desde terceros; el reconocimiento se ejecuta en el navegador. Revisar monto, fecha, comercio y cuenta. XML admite CRC. Las fotos comprimidas aumentan el tamaño del almacenamiento local; si se agota, guardar falla. Recuperación por correo no implementada. Asistente inicial y reportes heredados, no rediseñados integralmente.
